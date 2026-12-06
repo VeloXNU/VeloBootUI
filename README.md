@@ -1,6 +1,69 @@
-# NT01 Firmware UI
+# VeloBootUI
+
+<p>
+  <img alt="C99 Freestanding" src="https://img.shields.io/badge/C99-Freestanding-0284C7?style=flat-square">
+  <img alt="Dependencies" src="https://img.shields.io/badge/Dependencies-Zero-059669?style=flat-square">
+  <img alt="Sanitizers" src="https://img.shields.io/badge/Sanitizers-ASan%20%2B%20UBSan-2563EB?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/License-BSD--2--Clause--Patent-6366F1?style=flat-square">
+</p>
 
 A host-first, freestanding-friendly boot progress renderer. The library writes directly into a caller-provided 32-bit framebuffer. It does not select an operating system, define a boot chain, read files, allocate memory, or depend on UEFI.
+
+## Preview Gallery
+
+Every PNG below is generated directly by the pure C framebuffer renderer (`make gallery`), not a web mockup or hand-edited screenshot.
+
+### Landscape & Error States
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="gallery/landscape-1920.png" alt="1920 x 1080 landscape active stage">
+      <br><sub><b>1920 × 1080</b> · 4 external stages · active stage 3/4</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="gallery/landscape-error.png" alt="2560 x 1440 landscape error state">
+      <br><sub><b>2560 × 1440</b> · 4 external stages · caller-supplied error state</sub>
+    </td>
+  </tr>
+</table>
+
+### Portrait & Mobile Layouts
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="gallery/nt01-payload.png" alt="1800 x 2880 portrait payload stage" width="240">
+      <br><sub><b>1800 × 2880</b> · High-DPI portrait · stage 2/4</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="gallery/phone-1080.png" alt="1080 x 1920 portrait loader stage" width="240">
+      <br><sub><b>1080 × 1920</b> · 1080p phone · stage 3/4</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="gallery/phone-720.png" alt="720 x 1280 compact portrait stage" width="240">
+      <br><sub><b>720 × 1280</b> · Compact 720p phone · stage 2/4</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More Renders: Handoff &amp; 6-Stage Plan</strong></summary>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="gallery/nt01-handoff.png" alt="1800 x 2880 handoff stage" width="240">
+      <br><sub><b>1800 × 2880</b> · Stage 4/4 handoff</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="gallery/six-stage-plan.png" alt="1280 x 720 six-stage external plan">
+      <br><sub><b>1280 × 720</b> · Custom 6-stage external plan</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ## Build and verify
 
