@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boot UI render gallery</title><style>
+:root { color-scheme: dark; background:#0b0e12; color:#f1f0e9; font-family:system-ui,sans-serif }
+body { margin:0; padding:40px } header { max-width:900px; margin-bottom:32px }
+h1 { font-weight:500; letter-spacing:-.03em } header p { color:#8b9798; line-height:1.6 }
+main { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; align-items:start }
+article { overflow:hidden; border:1px solid #263033; border-radius:16px; background:#13181d }
+img { display:block; width:100%; max-height:720px; object-fit:contain; background:#0b0e12 }
+article div { padding:16px } h2 { margin:0 0 6px; font-size:15px; font-weight:550 }
+p { margin:0; color:#7f8b8d; font-size:12px } code { color:#9be7c4 }
+</style></head><body><header><h1>Boot UI render gallery</h1>
+<p>Pure C framebuffer output. No UEFI, browser or hardware dependency. Every plan and current state is supplied by the caller. See <code>include/boot_ui.h</code>.</p></header><main><article><img src="nt01-payload.png" alt="1800 × 2880"><div><h2>1800 × 2880</h2><p>4 external stages · state 2</p></div></article><article><img src="nt01-handoff.png" alt="1800 × 2880"><div><h2>1800 × 2880</h2><p>4 external stages · state 4</p></div></article><article><img src="phone-1080.png" alt="1080 × 1920"><div><h2>1080 × 1920</h2><p>4 external stages · state 3</p></div></article><article><img src="phone-720.png" alt="720 × 1280"><div><h2>720 × 1280</h2><p>4 external stages · state 2</p></div></article><article><img src="landscape-1920.png" alt="1920 × 1080"><div><h2>1920 × 1080</h2><p>4 external stages · state 3</p></div></article><article><img src="landscape-error.png" alt="2560 × 1440"><div><h2>2560 × 1440</h2><p>4 external stages · state 3 · error</p></div></article><article><img src="six-stage-plan.png" alt="1280 × 720"><div><h2>1280 × 720</h2><p>6 external stages · state 4</p></div></article></main></body></html>
